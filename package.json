@@ -1,0 +1,31 @@
+{
+  "name": "blogger-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for posting to Google Blogger via Blogger API v3",
+  "type": "module",
+  "bin": {
+    "blogger-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "auth": "node dist/auth-cli.js"
+  },
+  "keywords": ["mcp", "blogger", "google", "claude"],
+  "author": "mech12",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "google-auth-library": "^9.15.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
